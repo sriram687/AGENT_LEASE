@@ -36,4 +36,3 @@ coverage/
 
 # Render
 .render-build-cache/
-config.bat
